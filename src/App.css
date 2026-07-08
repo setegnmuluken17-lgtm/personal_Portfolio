@@ -1,0 +1,334 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:#f5f5f5;
+}
+
+/* =====================
+   MAIN LAYOUT
+===================== */
+
+.container{
+  display:flex;
+  min-height:100vh;
+}
+
+.left-panel{
+  width:35%;
+  background:#d89c1f;
+  color:#0c3f87;
+  padding:30px;
+}
+
+.right-panel{
+  width:65%;
+  background:#0c3f87;
+  color:white;
+  padding:40px;
+}
+
+/* =====================
+   PROFILE
+===================== */
+
+.profile-img{
+  width:220px;
+  height:270px;
+  border-radius:50%;
+  object-fit:cover;
+  display:block;
+  margin:0 auto;
+  border:5px solid rgb(102, 111, 212);
+}
+
+.left-panel h1{
+  text-align:center;
+  margin-top:20px;
+  font-size:32px;
+}
+
+.left-panel h3{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+/* =====================
+   SECTION TITLE
+===================== */
+
+.section-title{
+  background:#0c3f87;
+  color:white;
+  text-align:center;
+  padding:12px;
+  border-radius:30px;
+  margin:25px 0;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+
+/* =====================
+   CONTACT
+===================== */
+
+.contact p{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin:12px 0;
+}
+
+.contact a{
+  text-decoration:none;
+  color:#0c3f87;
+  font-weight:600;
+}
+
+.contact a:hover{
+  color:white;
+  text-decoration:underline;
+}
+
+.icon{
+  font-size:18px;
+}
+
+/* =====================
+   SKILLS
+===================== */
+
+.skills{
+  list-style:none;
+  padding:0;
+}
+
+.skills li{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin:12px 0;
+  font-size:16px;
+  font-weight:500;
+}
+
+.skill-icon{
+  font-size:24px;
+}
+
+.html{
+  color:#e34f26;
+}
+
+.css{
+  color:#1572b6;
+}
+
+.js{
+  color:#f7df1e;
+}
+
+.react{
+  color:#61dafb;
+}
+
+.python{
+  color:#3776ab;
+}
+
+.git{
+  color:#f1502f;
+}
+
+/* =====================
+   EDUCATION
+===================== */
+
+.education{
+  margin-top:15px;
+}
+
+.edu-header{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.edu-logo{
+  width:28px;
+  height:30px;
+  border-radius: 50%;
+  object-fit:contain;
+  border: solid 1px #0c3f87;
+}
+
+.edu-info h4{
+  color:#0c3f87;
+  margin-bottom:5px;
+}
+
+.edu-info p{
+  margin:4px 0;
+}
+
+/* =====================
+   RIGHT PANEL
+===================== */
+
+.right-panel section{
+  margin-bottom:40px;
+}
+
+.right-panel h2{
+  border-bottom:3px solid #d89c1f;
+  padding-bottom:10px;
+  margin-bottom:20px;
+  color:#fff;
+}
+
+/* =====================
+   PROJECTS
+===================== */
+
+.project{
+  background:rgba(255,255,255,0.08);
+  padding:20px;
+  border-radius:15px;
+  margin-bottom:20px;
+  transition:0.3s;
+}
+
+.project:hover{
+  transform:translateY(-5px);
+  background:rgba(255,255,255,0.15);
+}
+
+.project h3{
+  color:#ffd54f;
+  margin-bottom:10px;
+}
+
+.project p{
+  line-height:1.6;
+}
+
+/* =====================
+   LISTS
+===================== */
+
+.right-panel ul{
+  padding-left:20px;
+}
+
+.right-panel li{
+  margin-bottom:10px;
+}
+
+/* =====================
+   BUTTONS
+===================== */
+
+.btn{
+  display:inline-block;
+  background:#d89c1f;
+  color:white;
+  padding:12px 25px;
+  border-radius:25px;
+  text-decoration:none;
+  margin-top:15px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:white;
+  color:#0c3f87;
+}
+
+/* =====================
+   SCROLLBAR
+===================== */
+
+::-webkit-scrollbar{
+  width:10px;
+}
+
+::-webkit-scrollbar-track{
+  background:#f1f1f1;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#0c3f87;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+
+@media(max-width:900px){
+
+  .container{
+    flex-direction:column;
+  }
+
+  .left-panel,
+  .right-panel{
+    width:100%;
+  }
+
+  .profile-img{
+    width:180px;
+    height:180px;
+  }
+
+  .edu-header{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .skills li{
+    justify-content:center;
+  }
+
+  .contact p{
+    justify-content:center;
+  }
+}
+a,
+button,
+.project,
+.skill-icon {
+  cursor: pointer;
+}
+.cursor{
+  width:20px;
+  height:20px;
+  background:#ffd700;
+  border-radius:50%;
+  position:fixed;
+  pointer-events:none;
+  transform:translate(-50%,-50%);
+  box-shadow:0 0 20px #ffd700;
+}
+.pr{
+  font-family: 'Segoe UI', sans-serif;
+  font-weight: 400px;
+}
+.cv-btn{
+  display:inline-block;
+  background:#0c3f87;
+  color:white;
+  padding:12px 24px;
+  border-radius:30px;
+  text-decoration:none;
+  margin-top:20px;
+  margin-left:100px;
+  font-weight:bold;
+}
+
+.cv-btn:hover{
+  background:#d89c1f;
+}
